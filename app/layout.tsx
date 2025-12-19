@@ -15,21 +15,8 @@ export const metadata: Metadata = {
   keywords: ["web development", "app development", "UI/UX design", "IT consulting", "technology solutions"],
   authors: [{ name: "Zenvexia Solutions" }],
   icons: {
-    icon: [
-      {
-        url: "/icon-light-32x32.png",
-        media: "(prefers-color-scheme: light)",
-      },
-      {
-        url: "/icon-dark-32x32.png",
-        media: "(prefers-color-scheme: dark)",
-      },
-      {
-        url: "/icon.svg",
-        type: "image/svg+xml",
-      },
-    ],
-    apple: "/apple-icon.png",
+    icon: "/logo/siteicon.png",
+    apple: "/logo/siteicon.png",
   },
 }
 
